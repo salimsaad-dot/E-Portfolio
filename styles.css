@@ -313,6 +313,12 @@
   .client-quote{ border-left:3px solid var(--accent); background:var(--accent-tint); padding:14px 18px; border-radius:0 10px 10px 0; }
   .client-quote p{ font-family:var(--display); font-size:18px; color:var(--ink); font-style:italic; line-height:1.45; }
   .client-quote cite{ display:block; margin-top:6px; font-family:var(--mono); font-size:11px; font-style:normal; text-transform:uppercase; letter-spacing:.06em; color:var(--accent); }
+  .result-row{ display:flex; gap:16px; align-items:center; }
+  .result-row .client-quote{ flex:1; }
+  .testimonial-shot{ flex:none; width:120px; border-radius:10px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,.18); transition:transform .2s ease; }
+  .testimonial-shot:hover{ transform:translateY(-2px); }
+  .testimonial-shot img{ display:block; width:100%; height:auto; }
+  @media (max-width:520px){ .result-row{ flex-direction:column; align-items:stretch; } .testimonial-shot{ width:160px; } }
 
   /* Findings log — replaces arrow bullet list */
   .findings{ display:flex; flex-direction:column; counter-reset:finding; }
